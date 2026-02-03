@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "321307747206",
+    "project_id": "lab7-push-test-d54e8",
+    "storage_bucket": "lab7-push-test-d54e8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:321307747206:android:846696dfeea5c166b08207",
+        "android_client_info": {
+          "package_name": "com.example.lab7a_nursyafiah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsBykN5IoZVgPR2QAAyxXbtDqGRWHqQTI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
